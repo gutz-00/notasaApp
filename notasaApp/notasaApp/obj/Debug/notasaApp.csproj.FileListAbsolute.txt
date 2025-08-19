@@ -1,0 +1,11 @@
+C:\Users\cj3027988\source\repos\notasaApp\notasaApp\obj\Debug\notasaApp.csproj.AssemblyReference.cache
+C:\Users\cj3027988\source\repos\notasaApp\notasaApp\obj\Debug\notasaApp.Properties.Resources.resources
+C:\Users\cj3027988\source\repos\notasaApp\notasaApp\obj\Debug\notasaApp.csproj.GenerateResource.cache
+C:\Users\cj3027988\source\repos\notasaApp\notasaApp\obj\Debug\notasaApp.csproj.CoreCompileInputs.cache
+C:\Users\cj3027988\source\repos\notasaApp\notasaApp\bin\Debug\notasaApp.exe.config
+C:\Users\cj3027988\source\repos\notasaApp\notasaApp\bin\Debug\notasaApp.exe
+C:\Users\cj3027988\source\repos\notasaApp\notasaApp\bin\Debug\notasaApp.pdb
+C:\Users\cj3027988\source\repos\notasaApp\notasaApp\obj\Debug\notasaApp.Form1.resources
+C:\Users\cj3027988\source\repos\notasaApp\notasaApp\obj\Debug\notasaApp.exe
+C:\Users\cj3027988\source\repos\notasaApp\notasaApp\obj\Debug\notasaApp.pdb
+C:\Users\cj3027988\source\repos\notasaApp\notasaApp\obj\Debug\notasaApp.Form2.resources
